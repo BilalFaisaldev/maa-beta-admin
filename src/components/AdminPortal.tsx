@@ -707,7 +707,7 @@ export default function AdminPortal({
                 type="password"
                 value={pin}
                 onChange={(e) => setPin(e.target.value)}
-                placeholder="Enter kitchen PIN (default: admin123)"
+                placeholder="Enter your Kitchen Admin PIN"
                 className="w-full rounded-xl border border-[#d8c8b6] bg-[#fdf9f2] px-4 py-3 text-sm font-medium outline-none focus:border-[#c87e1a]"
                 autoFocus
               />
@@ -729,7 +729,7 @@ export default function AdminPortal({
           </form>
 
           <div className="mt-5 flex items-center justify-between border-t border-[#efe2d3] pt-4 text-[11px] text-[#7c695d]">
-            <span>Default PIN: admin123</span>
+            <span>Authorized Kitchen Staff Only</span>
             <a
               href={customerSiteUrl}
               target="_blank"
